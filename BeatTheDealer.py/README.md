@@ -4,7 +4,7 @@
 This program is dice game. They player will get $100 starting out and goal
 of the game in to beat the dealer by getting or getting closer to 21.
 
-##S kills Practiced:
+## Skills Practiced:
 - Creating and using functions in Python
 - Using loops and conditional statements
 - Generating random numbers with the random module
