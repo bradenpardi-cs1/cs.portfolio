@@ -1,12 +1,12 @@
-#Loan Payment
+# Loan Payment
 
-##Description
+## Description
 
-##Skills Practiced:
+## Skills Practiced:
 
-##What I Learned:
+## What I Learned:
 
-##Future Improvements:
+## Future Improvements:
 
-##Author
+## Author
 Created by Braden Pardi as part of my Computer Science I coursework.
