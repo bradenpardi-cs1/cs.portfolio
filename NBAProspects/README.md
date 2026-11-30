@@ -18,6 +18,10 @@ scouting report.
 - How to use nested if statements to evaluate multiple requirements
 -  
 ## Future Improvements:
-
+- Add more statistics to make player evaluations more accurate
+- Include more detailed scouting reports
+- Add additional player positions or categories
+- Allow user to compare multiple prospects
+  
 ## Author
 Created by Braden Pardi as part of my Computer Science I coursework.
