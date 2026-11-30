@@ -1,6 +1,6 @@
 #Beat The Dealer
 
-##Description:
+##Description
 This program is dice game. They player will get $100 starting out and goal
 of the game in to beat the dealer by getting or getting closer to 21.
 
@@ -24,4 +24,4 @@ of the game in to beat the dealer by getting or getting closer to 21.
 -Improve the overall user experience
 
 ##Author
-Created by Braden Pardi as part of my Computer Science I coursework
+Created by Braden Pardi as part of my Computer Science I coursework.
